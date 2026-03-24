@@ -1,0 +1,41 @@
+﻿Configuration on demand is an incubating feature.
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\gajbh\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: FA:17:E4:AC:93:40:8D:5D:45:CC:D1:EA:CC:5F:47:35
+SHA1: EF:19:80:E6:B9:43:D6:C6:C1:30:C8:32:F7:07:D5:1B:81:6D:E4:FF
+SHA-256: 17:A8:FE:51:8F:E2:0B:99:9A:68:DA:6B:4D:CF:2D:8E:32:54:90:64:73:7A:80:21:2C:67:CB:A4:F0:C2:72:C5
+Valid until: Thursday, February 24, 2056
+----------
+Variant: release
+Config: release
+Store: D:\Trash\Smart-Women-Safety-SOS-App\app\new-release-key.jks
+Alias: androidreleasekey
+MD5: 3C:E7:ED:7A:C8:DF:CB:B1:23:EC:78:2F:CC:B2:AC:36
+SHA1: CE:29:05:14:43:DA:F9:5F:5C:53:6C:DA:8B:85:44:61:C8:21:F6:5B
+SHA-256: 0C:2B:15:C9:42:51:D1:41:8E:F7:CF:07:EC:B1:5D:2E:D3:B2:48:52:87:E5:A0:7E:FF:0A:0B:9B:C0:CC:56:B9
+Valid until: Friday, July 25, 2053
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\gajbh\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: FA:17:E4:AC:93:40:8D:5D:45:CC:D1:EA:CC:5F:47:35
+SHA1: EF:19:80:E6:B9:43:D6:C6:C1:30:C8:32:F7:07:D5:1B:81:6D:E4:FF
+SHA-256: 17:A8:FE:51:8F:E2:0B:99:9A:68:DA:6B:4D:CF:2D:8E:32:54:90:64:73:7A:80:21:2C:67:CB:A4:F0:C2:72:C5
+Valid until: Thursday, February 24, 2056
+----------
+
+[Incubating] Problems report is available at: file:///D:/Trash/Smart-Women-Safety-SOS-App/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 4s
+1 actionable task: 1 executed

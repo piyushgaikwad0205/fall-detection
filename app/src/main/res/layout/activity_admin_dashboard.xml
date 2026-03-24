@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@android:color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Admin Dashboard"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerAdminUsers"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Issue Management Section -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAdminIssues"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Manage Reported Issues"
+        android:textColor="@android:color/black"
+        app:icon="@drawable/ic_warning"
+        app:iconTint="@android:color/black"
+        app:cornerRadius="12dp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_marginBottom="16dp"
+        app:strokeColor="#DDDDDD"
+        xmlns:app="http://schemas.android.com/apk/res-auto"/>
+
+    <!-- Admin Settings Section (Divider) -->
+
+    <!-- Settings Label -->
+
+    <!-- Logout Admin Button (Styled precisely like Settings Logout) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAdminLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="64dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Logout Admin"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:paddingStart="40dp"
+        android:paddingEnd="40dp"
+        app:icon="@drawable/ic_logout"
+        app:iconTint="#FFFFFF"
+        app:iconSize="24dp"
+        app:iconGravity="textStart"
+        app:cornerRadius="32dp"
+        app:backgroundTint="#FF3333"
+        style="@style/Widget.Material3.Button"
+        app:elevation="4dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto"/>
+</LinearLayout>
